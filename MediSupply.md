@@ -7,7 +7,7 @@ A continuación se encuentran los recursos principales del proyecto:
 
 * [Carpeta principal](https://uniandes-my.sharepoint.com/shared?id=%2Fpersonal%2Ff%5Flozanof%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%20Final%201&listurl=%2Fpersonal%2Ff%5Flozanof%5Funiandes%5Fedu%5Fco%2FDocuments)
 
-[Miro](https://miro.com/app/board/uXjVJWcA32U=)
+* [Miro](https://miro.com/app/board/uXjVJWcA32U=)
 
 * [Acta de constitución](https://uniandes-my.sharepoint.com/:w:/g/personal/f_lozanof_uniandes_edu_co/EQRCywYQWHhErsQtAMCuI0kBXoOj-AN3oJfmUfN-DcECwg?e=6Gl3YI)
 
