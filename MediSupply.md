@@ -1,3 +1,4 @@
+# Proyecto final 1 - MISW Grupo 16
 # MediSupply
 
 MediSupply es una nueva plataforma tecnológica central que comprende una aplicación web y una aplicación móvil, diseñada para optimizar integralmente la cadena de suministro de insumos médicos. Su objetivo principal es unificar el registro y la consulta de información clave sobre productos, proveedores, clientes y órdenes, apoyando la toma de decisiones con datos en tiempo real y permitiendo la ejecución eficiente de tareas operativas críticas como compras, gestión de inventarios y logística.
