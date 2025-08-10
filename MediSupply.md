@@ -12,4 +12,4 @@ A continuación se encuentran los recursos principales del proyecto:
 
 * [Acta de constitución](https://uniandes-my.sharepoint.com/:w:/g/personal/f_lozanof_uniandes_edu_co/EQRCywYQWHhErsQtAMCuI0kBXoOj-AN3oJfmUfN-DcECwg?e=6Gl3YI)
 
-* [Tablero Jira](https://proyecto-final-miso.atlassian.net/jira/software/projects/KAN/list)
+* [Tablero Jira](https://proyecto-final-miso.atlassian.net/jira/software/projects/KAN/boards/1)
